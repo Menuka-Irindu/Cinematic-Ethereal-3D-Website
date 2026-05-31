@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+  background-color: #0a0608;
+  color: #ffffff;
+  font-family: 'Imprima', sans-serif;
+  scrollbar-gutter: stable;
+}
+
+/* Custom font utility classes if needed */
+.font-viaoda {
+  font-family: 'Viaoda Libre', serif;
+}
+
+.font-imprima {
+  font-family: 'Imprima', sans-serif;
+}
+
+/* Keyframes and Animations */
+@keyframes bobUp {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.animate-bob {
+  animation: bobUp 1.8s ease-in-out infinite;
+}
+
+/* Disable transitions for curtains after page entry is done */
+.no-transition {
+  transition: none !important;
+}
